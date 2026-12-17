@@ -1,0 +1,882 @@
+{
+  "categories": [
+    {
+      "slug": "laundry",
+      "parent": null,
+      "order": 1,
+      "image": "category-laundry.webp",
+      "name": {
+        "ar": "غسيل الملابس",
+        "en": "Laundry"
+      }
+    },
+    {
+      "slug": "laundry-gel",
+      "parent": "laundry",
+      "order": 2,
+      "image": "category-laundry-gel.webp",
+      "name": {
+        "ar": "جل الغسيل",
+        "en": "Laundry gel"
+      }
+    },
+    {
+      "slug": "abaya-shampoo",
+      "parent": "laundry",
+      "order": 3,
+      "image": "category-abaya-shampoo.webp",
+      "name": {
+        "ar": "شامبو العبايات",
+        "en": "Abaya shampoo"
+      }
+    },
+    {
+      "slug": "fabric-softener",
+      "parent": "laundry",
+      "order": 4,
+      "image": "category-fabric-softener.webp",
+      "name": {
+        "ar": "منعم ومعطر الملابس",
+        "en": "Fabric softener"
+      }
+    },
+    {
+      "slug": "dishwashing",
+      "parent": null,
+      "order": 5,
+      "image": "category-dishwashing.webp",
+      "name": {
+        "ar": "غسيل الصحون",
+        "en": "Dishwashing"
+      }
+    },
+    {
+      "slug": "hand-soap",
+      "parent": null,
+      "order": 6,
+      "image": "category-hand-soap.webp",
+      "name": {
+        "ar": "صابون الأيدي",
+        "en": "Hand soap"
+      }
+    },
+    {
+      "slug": "liquid-hand-soap",
+      "parent": "hand-soap",
+      "order": 7,
+      "image": "category-liquid-hand-soap.webp",
+      "name": {
+        "ar": "صابون سائل",
+        "en": "Liquid soap"
+      }
+    },
+    {
+      "slug": "foam-hand-soap",
+      "parent": "hand-soap",
+      "order": 8,
+      "image": "category-foam-hand-soap.webp",
+      "name": {
+        "ar": "صابون رغوي",
+        "en": "Foam soap"
+      }
+    },
+    {
+      "slug": "floor-cleaners",
+      "parent": null,
+      "order": 9,
+      "image": "category-floor-cleaners.webp",
+      "name": {
+        "ar": "منظفات الأرضيات",
+        "en": "Floor cleaners"
+      }
+    },
+    {
+      "slug": "disinfectants",
+      "parent": null,
+      "order": 10,
+      "image": "category-disinfectants.webp",
+      "name": {
+        "ar": "المطهرات والمعقمات",
+        "en": "Disinfectants"
+      }
+    },
+    {
+      "slug": "kitchen-and-glass",
+      "parent": null,
+      "order": 11,
+      "image": "category-kitchen-and-glass.webp",
+      "name": {
+        "ar": "الأفران والزجاج",
+        "en": "Ovens & glass"
+      }
+    },
+    {
+      "slug": "value-cartons",
+      "parent": null,
+      "order": 12,
+      "image": "category-value-cartons.webp",
+      "name": {
+        "ar": "كراتين التوفير",
+        "en": "Value cartons"
+      }
+    },
+    {
+      "slug": "bundles",
+      "parent": null,
+      "order": 13,
+      "image": "category-bundles.webp",
+      "name": {
+        "ar": "باقات التوفير",
+        "en": "Bundles"
+      }
+    }
+  ],
+  "products": [
+    {
+      "slug": "laundry-gel-french-perfume",
+      "category": "laundry-gel",
+      "price": 39.99,
+      "discountPrice": 29.99,
+      "images": [
+        "laundry-gel-french-perfume.webp"
+      ],
+      "ar": {
+        "name": "جل غسيل الملابس بالعطور الفرنسية",
+        "size": "4.25 كجم",
+        "brand": "كادي كلين",
+        "summary": "جل مركّز لغسيل الملابس برائحة العطور الفرنسية.",
+        "description": "جل مركّز لغسيل الملابس برائحة العطور الفرنسية.\n- يزيل البقع والأوساخ\n- مناسب لجميع أنواع الأقمشة، البيضاء والملونة\n- يصلح للغسالات العادية والأوتوماتيكية"
+      },
+      "en": {
+        "name": "Laundry gel, French perfume",
+        "size": "4.25 kg",
+        "brand": "Cady Clean",
+        "summary": "Concentrated laundry gel with a French perfume scent.",
+        "description": "Concentrated laundry gel with a French perfume scent.\n- Lifts stains and dirt\n- For all fabrics, whites and colours\n- Works in regular and automatic machines"
+      }
+    },
+    {
+      "slug": "laundry-gel-jasmine",
+      "category": "laundry-gel",
+      "price": 39.99,
+      "discountPrice": 29.99,
+      "images": [
+        "laundry-gel-jasmine.webp",
+        "laundry-gel-jasmine-2.webp",
+        "laundry-gel-jasmine-3.webp",
+        "laundry-gel-jasmine-4.webp"
+      ],
+      "ar": {
+        "name": "جل غسيل الملابس نقاء الياسمين",
+        "size": "4.25 كجم",
+        "brand": "كادي كلين",
+        "summary": "جل مركّز لغسيل الملابس برائحة الياسمين.",
+        "description": "جل مركّز لغسيل الملابس برائحة الياسمين.\n- يزيل البقع والأوساخ\n- مناسب لجميع أنواع الأقمشة، البيضاء والملونة\n- يصلح للغسالات العادية والأوتوماتيكية"
+      },
+      "en": {
+        "name": "Laundry gel, pure jasmine",
+        "size": "4.25 kg",
+        "brand": "Cady Clean",
+        "summary": "Concentrated laundry gel with a jasmine scent.",
+        "description": "Concentrated laundry gel with a jasmine scent.\n- Lifts stains and dirt\n- For all fabrics, whites and colours\n- Works in regular and automatic machines"
+      }
+    },
+    {
+      "slug": "laundry-gel-lavender",
+      "category": "laundry-gel",
+      "price": 39.99,
+      "discountPrice": 29.99,
+      "images": [
+        "laundry-gel-lavender.webp"
+      ],
+      "ar": {
+        "name": "جل غسيل الملابس زهرة اللافندر",
+        "size": "4.25 كجم",
+        "brand": "كادي كلين",
+        "summary": "جل مركّز لغسيل الملابس برائحة اللافندر.",
+        "description": "جل مركّز لغسيل الملابس برائحة اللافندر.\n- يزيل البقع والأوساخ\n- مناسب لجميع أنواع الأقمشة، البيضاء والملونة\n- يصلح للغسالات العادية والأوتوماتيكية"
+      },
+      "en": {
+        "name": "Laundry gel, lavender bloom",
+        "size": "4.25 kg",
+        "brand": "Cady Clean",
+        "summary": "Concentrated laundry gel with a lavender scent.",
+        "description": "Concentrated laundry gel with a lavender scent.\n- Lifts stains and dirt\n- For all fabrics, whites and colours\n- Works in regular and automatic machines"
+      }
+    },
+    {
+      "slug": "abaya-shampoo-rose",
+      "category": "abaya-shampoo",
+      "price": 19.99,
+      "discountPrice": null,
+      "images": [
+        "abaya-shampoo-rose.webp",
+        "abaya-shampoo-rose-2.webp",
+        "abaya-shampoo-rose-3.webp",
+        "abaya-shampoo-rose-4.webp"
+      ],
+      "ar": {
+        "name": "شامبو غسيل العبايات بعطر الورد",
+        "size": "2 لتر",
+        "brand": "كادي كلين",
+        "summary": "شامبو مخصص للعبايات والملابس الداكنة برائحة الورد.",
+        "description": "شامبو مخصص للعبايات والملابس الداكنة برائحة الورد.\n- تنظيف لطيف يحافظ على لون العباية\n- يترك القماش ناعمًا\n- يصلح للغسالة الأوتوماتيكية"
+      },
+      "en": {
+        "name": "Abaya shampoo, rose",
+        "size": "2 L",
+        "brand": "Cady Clean",
+        "summary": "A shampoo made for abayas and dark clothes, rose scented.",
+        "description": "A shampoo made for abayas and dark clothes, rose scented.\n- Gentle cleaning that keeps the abaya’s colour\n- Leaves the fabric soft\n- Safe in automatic machines"
+      }
+    },
+    {
+      "slug": "abaya-shampoo-lavender",
+      "category": "abaya-shampoo",
+      "price": 19.99,
+      "discountPrice": null,
+      "images": [
+        "abaya-shampoo-lavender.webp"
+      ],
+      "ar": {
+        "name": "شامبو غسيل العبايات بعطر اللافندر",
+        "size": "2 لتر",
+        "brand": "كادي كلين",
+        "summary": "شامبو مخصص للعبايات والملابس الداكنة برائحة اللافندر.",
+        "description": "شامبو مخصص للعبايات والملابس الداكنة برائحة اللافندر.\n- تنظيف لطيف يحافظ على لون العباية\n- يترك القماش ناعمًا\n- يصلح للغسالة الأوتوماتيكية"
+      },
+      "en": {
+        "name": "Abaya shampoo, lavender",
+        "size": "2 L",
+        "brand": "Cady Clean",
+        "summary": "A shampoo made for abayas and dark clothes, lavender scented.",
+        "description": "A shampoo made for abayas and dark clothes, lavender scented.\n- Gentle cleaning that keeps the abaya’s colour\n- Leaves the fabric soft\n- Safe in automatic machines"
+      }
+    },
+    {
+      "slug": "abaya-shampoo-oud-musk",
+      "category": "abaya-shampoo",
+      "price": 19.99,
+      "discountPrice": null,
+      "images": [
+        "abaya-shampoo-oud-musk.webp"
+      ],
+      "ar": {
+        "name": "شامبو غسيل العبايات بعطر العود والمسك",
+        "size": "2 لتر",
+        "brand": "كادي كلين",
+        "summary": "شامبو مخصص للعبايات والملابس الداكنة برائحة العود والمسك.",
+        "description": "شامبو مخصص للعبايات والملابس الداكنة برائحة العود والمسك.\n- تنظيف لطيف يحافظ على لون العباية\n- يترك القماش ناعمًا\n- يصلح للغسالة الأوتوماتيكية"
+      },
+      "en": {
+        "name": "Abaya shampoo, oud & musk",
+        "size": "2 L",
+        "brand": "Cady Clean",
+        "summary": "A shampoo made for abayas and dark clothes, oud and musk scented.",
+        "description": "A shampoo made for abayas and dark clothes, oud and musk scented.\n- Gentle cleaning that keeps the abaya’s colour\n- Leaves the fabric soft\n- Safe in automatic machines"
+      }
+    },
+    {
+      "slug": "fabric-softener-blossom",
+      "category": "fabric-softener",
+      "price": 17.99,
+      "discountPrice": null,
+      "images": [
+        "fabric-softener-blossom.webp",
+        "fabric-softener-blossom-2.webp",
+        "fabric-softener-blossom-3.webp",
+        "fabric-softener-blossom-4.webp"
+      ],
+      "ar": {
+        "name": "معطر ومنعم الملابس نعومة الزهر",
+        "size": "2 لتر",
+        "brand": "كادي كلين",
+        "summary": "منعم ومعطر للملابس برائحة الزهور.",
+        "description": "منعم ومعطر للملابس برائحة الزهور.\n- نعومة ورائحة زهرية\n- يقلل الكهرباء الساكنة في الملابس\n- مناسب لجميع الأقمشة"
+      },
+      "en": {
+        "name": "Fabric softener, soft blossom",
+        "size": "2 L",
+        "brand": "Cady Clean",
+        "summary": "Softener and freshener with a blossom scent.",
+        "description": "Softener and freshener with a blossom scent.\n- Softness with a floral scent\n- Reduces static in clothes\n- For all fabrics"
+      }
+    },
+    {
+      "slug": "fabric-softener-silky-rose",
+      "category": "fabric-softener",
+      "price": 17.99,
+      "discountPrice": null,
+      "images": [
+        "fabric-softener-silky-rose.webp",
+        "fabric-softener-silky-rose-2.webp",
+        "fabric-softener-silky-rose-3.webp",
+        "fabric-softener-silky-rose-4.webp"
+      ],
+      "ar": {
+        "name": "معطر ومنعم الملابس حرير الورد",
+        "size": "2 لتر",
+        "brand": "كادي كلين",
+        "summary": "منعم ومعطر للملابس برائحة الورد.",
+        "description": "منعم ومعطر للملابس برائحة الورد.\n- نعومة ورائحة زهرية\n- يقلل الكهرباء الساكنة في الملابس\n- مناسب لجميع الأقمشة"
+      },
+      "en": {
+        "name": "Fabric softener, silky rose",
+        "size": "2 L",
+        "brand": "Cady Clean",
+        "summary": "Softener and freshener with a rose scent.",
+        "description": "Softener and freshener with a rose scent.\n- Softness with a floral scent\n- Reduces static in clothes\n- For all fabrics"
+      }
+    },
+    {
+      "slug": "dish-soap-apple",
+      "category": "dishwashing",
+      "price": 17.99,
+      "discountPrice": 12.99,
+      "images": [
+        "dish-soap-apple.webp",
+        "dish-soap-apple-2.webp",
+        "dish-soap-apple-3.webp",
+        "dish-soap-apple-4.webp"
+      ],
+      "ar": {
+        "name": "سائل غسيل الصحون انتعاش التفاح",
+        "size": "1.5 لتر",
+        "brand": "كادي كلين",
+        "summary": "سائل لغسيل الصحون برائحة التفاح.",
+        "description": "سائل لغسيل الصحون برائحة التفاح.\n- رغوة غنية تزيل الدهون\n- تركيز عالٍ، كمية قليلة تكفي\n- لطيف على اليدين"
+      },
+      "en": {
+        "name": "Dish soap, fresh apple",
+        "size": "1.5 L",
+        "brand": "Cady Clean",
+        "summary": "Dishwashing liquid with an apple scent.",
+        "description": "Dishwashing liquid with an apple scent.\n- Rich foam that cuts through grease\n- Concentrated, a little goes a long way\n- Kind to your hands"
+      }
+    },
+    {
+      "slug": "dish-soap-green-tea",
+      "category": "dishwashing",
+      "price": 17.99,
+      "discountPrice": 12.99,
+      "images": [
+        "dish-soap-green-tea.webp"
+      ],
+      "ar": {
+        "name": "سائل غسيل الصحون انتعاش الشاي الأخضر",
+        "size": "1.5 لتر",
+        "brand": "كادي كلين",
+        "summary": "سائل لغسيل الصحون برائحة الشاي الأخضر.",
+        "description": "سائل لغسيل الصحون برائحة الشاي الأخضر.\n- رغوة غنية تزيل الدهون\n- تركيز عالٍ، كمية قليلة تكفي\n- لطيف على اليدين"
+      },
+      "en": {
+        "name": "Dish soap, fresh green tea",
+        "size": "1.5 L",
+        "brand": "Cady Clean",
+        "summary": "Dishwashing liquid with a green tea scent.",
+        "description": "Dishwashing liquid with a green tea scent.\n- Rich foam that cuts through grease\n- Concentrated, a little goes a long way\n- Kind to your hands"
+      }
+    },
+    {
+      "slug": "hand-soap-brightest-pink",
+      "category": "liquid-hand-soap",
+      "price": 12.99,
+      "discountPrice": null,
+      "images": [
+        "hand-soap-brightest-pink.webp"
+      ],
+      "ar": {
+        "name": "سائل غسيل الأيدي برايتست بينك",
+        "size": "500 مل",
+        "brand": "كادي كلين",
+        "summary": "صابون سائل للأيدي برائحة برايتست بينك.",
+        "description": "صابون سائل للأيدي برائحة برايتست بينك.\n- ينظف اليدين ويرطبهما\n- عبوة بمضخة للاستخدام اليومي"
+      },
+      "en": {
+        "name": "Hand soap, Brightest Pink",
+        "size": "500 ml",
+        "brand": "Cady Clean",
+        "summary": "Liquid hand soap in the Brightest Pink scent.",
+        "description": "Liquid hand soap in the Brightest Pink scent.\n- Cleans and moisturises hands\n- Pump bottle for everyday use"
+      }
+    },
+    {
+      "slug": "hand-soap-brightest-blue",
+      "category": "liquid-hand-soap",
+      "price": 12.99,
+      "discountPrice": null,
+      "images": [
+        "hand-soap-brightest-blue.webp",
+        "hand-soap-brightest-blue-2.webp",
+        "hand-soap-brightest-blue-3.webp",
+        "hand-soap-brightest-blue-4.webp"
+      ],
+      "ar": {
+        "name": "سائل غسيل الأيدي برايتست بلو",
+        "size": "500 مل",
+        "brand": "كادي كلين",
+        "summary": "صابون سائل للأيدي برائحة برايتست بلو.",
+        "description": "صابون سائل للأيدي برائحة برايتست بلو.\n- ينظف اليدين ويرطبهما\n- عبوة بمضخة للاستخدام اليومي"
+      },
+      "en": {
+        "name": "Hand soap, Brightest Blue",
+        "size": "500 ml",
+        "brand": "Cady Clean",
+        "summary": "Liquid hand soap in the Brightest Blue scent.",
+        "description": "Liquid hand soap in the Brightest Blue scent.\n- Cleans and moisturises hands\n- Pump bottle for everyday use"
+      }
+    },
+    {
+      "slug": "hand-soap-candy",
+      "category": "liquid-hand-soap",
+      "price": 12.99,
+      "discountPrice": null,
+      "images": [
+        "hand-soap-candy.webp"
+      ],
+      "ar": {
+        "name": "سائل غسيل الأيدي كاندي سنت",
+        "size": "500 مل",
+        "brand": "كادي كلين",
+        "summary": "صابون سائل للأيدي برائحة الكاندي.",
+        "description": "صابون سائل للأيدي برائحة الكاندي.\n- ينظف اليدين ويرطبهما\n- عبوة بمضخة للاستخدام اليومي"
+      },
+      "en": {
+        "name": "Hand soap, Candy Scent",
+        "size": "500 ml",
+        "brand": "Cady Clean",
+        "summary": "Liquid hand soap in the Candy scent.",
+        "description": "Liquid hand soap in the Candy scent.\n- Cleans and moisturises hands\n- Pump bottle for everyday use"
+      }
+    },
+    {
+      "slug": "hand-soap-sparkling-cloud",
+      "category": "liquid-hand-soap",
+      "price": 12.99,
+      "discountPrice": null,
+      "images": [
+        "hand-soap-sparkling-cloud.webp"
+      ],
+      "ar": {
+        "name": "سائل غسيل الأيدي سباركلينج كلاود",
+        "size": "500 مل",
+        "brand": "كادي كلين",
+        "summary": "صابون سائل للأيدي برائحة سباركلينج كلاود.",
+        "description": "صابون سائل للأيدي برائحة سباركلينج كلاود.\n- ينظف اليدين ويرطبهما\n- عبوة بمضخة للاستخدام اليومي"
+      },
+      "en": {
+        "name": "Hand soap, Sparkling Cloud",
+        "size": "500 ml",
+        "brand": "Cady Clean",
+        "summary": "Liquid hand soap in the Sparkling Cloud scent.",
+        "description": "Liquid hand soap in the Sparkling Cloud scent.\n- Cleans and moisturises hands\n- Pump bottle for everyday use"
+      }
+    },
+    {
+      "slug": "foam-soap-avocado",
+      "category": "foam-hand-soap",
+      "price": 14.99,
+      "discountPrice": null,
+      "images": [
+        "foam-soap-avocado.webp",
+        "foam-soap-avocado-2.webp",
+        "foam-soap-avocado-3.webp",
+        "foam-soap-avocado-4.webp"
+      ],
+      "ar": {
+        "name": "صابون اليد الرغوي أفوكادو",
+        "size": "320 مل",
+        "brand": "كادي كلين",
+        "summary": "صابون يد رغوي برائحة الأفوكادو.",
+        "description": "صابون يد رغوي برائحة الأفوكادو.\n- رغوة كثيفة جاهزة من المضخة\n- لطيف على البشرة ومناسب لكل العائلة"
+      },
+      "en": {
+        "name": "Foam hand soap, avocado",
+        "size": "320 ml",
+        "brand": "Cady Clean",
+        "summary": "Foaming hand soap with an avocado scent.",
+        "description": "Foaming hand soap with an avocado scent.\n- Dense foam straight from the pump\n- Gentle on skin, for the whole family"
+      }
+    },
+    {
+      "slug": "foam-soap-peach",
+      "category": "foam-hand-soap",
+      "price": 14.99,
+      "discountPrice": null,
+      "images": [
+        "foam-soap-peach.webp"
+      ],
+      "ar": {
+        "name": "صابون اليد الرغوي خوخ",
+        "size": "320 مل",
+        "brand": "كادي كلين",
+        "summary": "صابون يد رغوي برائحة الخوخ.",
+        "description": "صابون يد رغوي برائحة الخوخ.\n- رغوة كثيفة جاهزة من المضخة\n- لطيف على البشرة ومناسب لكل العائلة"
+      },
+      "en": {
+        "name": "Foam hand soap, peach",
+        "size": "320 ml",
+        "brand": "Cady Clean",
+        "summary": "Foaming hand soap with a peach scent.",
+        "description": "Foaming hand soap with a peach scent.\n- Dense foam straight from the pump\n- Gentle on skin, for the whole family"
+      }
+    },
+    {
+      "slug": "foam-soap-candy",
+      "category": "foam-hand-soap",
+      "price": 14.99,
+      "discountPrice": null,
+      "images": [
+        "foam-soap-candy.webp"
+      ],
+      "ar": {
+        "name": "صابون اليد الرغوي كاندي",
+        "size": "320 مل",
+        "brand": "كادي كلين",
+        "summary": "صابون يد رغوي برائحة الكاندي.",
+        "description": "صابون يد رغوي برائحة الكاندي.\n- رغوة كثيفة جاهزة من المضخة\n- لطيف على البشرة ومناسب لكل العائلة"
+      },
+      "en": {
+        "name": "Foam hand soap, candy",
+        "size": "320 ml",
+        "brand": "Cady Clean",
+        "summary": "Foaming hand soap with a candy scent.",
+        "description": "Foaming hand soap with a candy scent.\n- Dense foam straight from the pump\n- Gentle on skin, for the whole family"
+      }
+    },
+    {
+      "slug": "foam-soap-brightest-pink",
+      "category": "foam-hand-soap",
+      "price": 14.99,
+      "discountPrice": null,
+      "images": [
+        "foam-soap-brightest-pink.webp",
+        "foam-soap-brightest-pink-2.webp",
+        "foam-soap-brightest-pink-3.webp",
+        "foam-soap-brightest-pink-4.webp"
+      ],
+      "ar": {
+        "name": "صابون اليد الرغوي برايتست بينك",
+        "size": "320 مل",
+        "brand": "كادي كلين",
+        "summary": "صابون يد رغوي برائحة برايتست بينك.",
+        "description": "صابون يد رغوي برائحة برايتست بينك.\n- رغوة كثيفة جاهزة من المضخة\n- لطيف على البشرة ومناسب لكل العائلة"
+      },
+      "en": {
+        "name": "Foam hand soap, Brightest Pink",
+        "size": "320 ml",
+        "brand": "Cady Clean",
+        "summary": "Foaming hand soap in the Brightest Pink scent.",
+        "description": "Foaming hand soap in the Brightest Pink scent.\n- Dense foam straight from the pump\n- Gentle on skin, for the whole family"
+      }
+    },
+    {
+      "slug": "floor-cleaner-rose",
+      "category": "floor-cleaners",
+      "price": 17.25,
+      "discountPrice": null,
+      "images": [
+        "floor-cleaner-rose.webp"
+      ],
+      "ar": {
+        "name": "مطهر ومنظف الأرضيات برائحة الورد",
+        "size": "3 لتر",
+        "brand": "كادي كلين",
+        "summary": "مطهر ومنظف للأرضيات برائحة الورد.",
+        "description": "مطهر ومنظف للأرضيات برائحة الورد.\n- ينظف الأرضيات ويعطرها\n- مناسب للبلاط والرخام والسيراميك\n- سهل الاستخدام مع الممسحة أو الدلو"
+      },
+      "en": {
+        "name": "Floor cleaner, rose",
+        "size": "3 L",
+        "brand": "Cady Clean",
+        "summary": "Floor cleaner and disinfectant with a rose scent.",
+        "description": "Floor cleaner and disinfectant with a rose scent.\n- Cleans floors and leaves them scented\n- For tiles, marble and ceramic\n- Easy to use with a mop or a bucket"
+      }
+    },
+    {
+      "slug": "floor-cleaner-lavender",
+      "category": "floor-cleaners",
+      "price": 17.25,
+      "discountPrice": null,
+      "images": [
+        "floor-cleaner-lavender.webp"
+      ],
+      "ar": {
+        "name": "مطهر ومنظف الأرضيات برائحة اللافندر",
+        "size": "3 لتر",
+        "brand": "كادي كلين",
+        "summary": "مطهر ومنظف للأرضيات برائحة اللافندر.",
+        "description": "مطهر ومنظف للأرضيات برائحة اللافندر.\n- ينظف الأرضيات ويعطرها\n- مناسب للبلاط والرخام والسيراميك\n- سهل الاستخدام مع الممسحة أو الدلو"
+      },
+      "en": {
+        "name": "Floor cleaner, lavender",
+        "size": "3 L",
+        "brand": "Cady Clean",
+        "summary": "Floor cleaner and disinfectant with a lavender scent.",
+        "description": "Floor cleaner and disinfectant with a lavender scent.\n- Cleans floors and leaves them scented\n- For tiles, marble and ceramic\n- Easy to use with a mop or a bucket"
+      }
+    },
+    {
+      "slug": "floor-cleaner-french-perfume",
+      "category": "floor-cleaners",
+      "price": 17.25,
+      "discountPrice": null,
+      "images": [
+        "floor-cleaner-french-perfume.webp"
+      ],
+      "ar": {
+        "name": "مطهر ومنظف الأرضيات بالعطور الفرنسية",
+        "size": "3 لتر",
+        "brand": "كادي كلين",
+        "summary": "مطهر ومنظف للأرضيات برائحة العطور الفرنسية.",
+        "description": "مطهر ومنظف للأرضيات برائحة العطور الفرنسية.\n- ينظف الأرضيات ويعطرها\n- مناسب للبلاط والرخام والسيراميك\n- سهل الاستخدام مع الممسحة أو الدلو"
+      },
+      "en": {
+        "name": "Floor cleaner, French perfume",
+        "size": "3 L",
+        "brand": "Cady Clean",
+        "summary": "Floor cleaner and disinfectant with a French perfume scent.",
+        "description": "Floor cleaner and disinfectant with a French perfume scent.\n- Cleans floors and leaves them scented\n- For tiles, marble and ceramic\n- Easy to use with a mop or a bucket"
+      }
+    },
+    {
+      "slug": "disinfectant-750",
+      "category": "disinfectants",
+      "price": 12.99,
+      "discountPrice": null,
+      "images": [
+        "disinfectant-750.webp"
+      ],
+      "ar": {
+        "name": "مطهر ومعقم",
+        "size": "750 مل",
+        "brand": "كادي كلين",
+        "summary": "مطهر ومعقم مركّز للأسطح.",
+        "description": "مطهر ومعقم مركّز للأسطح.\n- لتنظيف الأسطح وتعقيمها في المنزل\n- مركّز، كمية قليلة تكفي\n- رائحة منعشة"
+      },
+      "en": {
+        "name": "Disinfectant",
+        "size": "750 ml",
+        "brand": "Cady Clean",
+        "summary": "Concentrated surface disinfectant.",
+        "description": "Concentrated surface disinfectant.\n- Cleans and sanitises household surfaces\n- Concentrated, a little is enough\n- Fresh scent"
+      }
+    },
+    {
+      "slug": "disinfectant-spray",
+      "category": "disinfectants",
+      "price": 17.99,
+      "discountPrice": 12.99,
+      "images": [
+        "disinfectant-spray.webp",
+        "disinfectant-spray-2.webp",
+        "disinfectant-spray-3.webp",
+        "disinfectant-spray-4.webp"
+      ],
+      "ar": {
+        "name": "مطهر ومعقم بخاخ",
+        "size": "750 مل",
+        "brand": "كادي كلين",
+        "summary": "مطهر ومعقم للأسطح في عبوة بخاخ جاهزة للاستخدام.",
+        "description": "مطهر ومعقم للأسطح في عبوة بخاخ جاهزة للاستخدام.\n- لتنظيف الأسطح وتعقيمها في المنزل\n- بخاخ جاهز للاستخدام مباشرة\n- رائحة منعشة"
+      },
+      "en": {
+        "name": "Disinfectant spray",
+        "size": "750 ml",
+        "brand": "Cady Clean",
+        "summary": "Surface disinfectant in a ready-to-use spray bottle.",
+        "description": "Surface disinfectant in a ready-to-use spray bottle.\n- Cleans and sanitises household surfaces\n- Ready to spray\n- Fresh scent"
+      }
+    },
+    {
+      "slug": "oven-cleaner",
+      "category": "kitchen-and-glass",
+      "price": 18.99,
+      "discountPrice": null,
+      "images": [
+        "oven-cleaner.webp"
+      ],
+      "ar": {
+        "name": "منظف الأفران",
+        "size": "1 لتر",
+        "brand": "كادي كلين",
+        "summary": "بخاخ رغوي لتنظيف الأفران والشوايات.",
+        "description": "بخاخ رغوي لتنظيف الأفران والشوايات.\n- يزيل الشحوم والبقع الصعبة\n- للأفران والشوايات وأدوات الطهي الحديدية\n- رذاذ رغوي واسع يسهّل التنظيف"
+      },
+      "en": {
+        "name": "Oven cleaner",
+        "size": "1 L",
+        "brand": "Cady Clean",
+        "summary": "Foam spray for ovens and grills.",
+        "description": "Foam spray for ovens and grills.\n- Removes grease and tough stains\n- For ovens, grills and iron cookware\n- Wide foam spray makes cleaning easier"
+      }
+    },
+    {
+      "slug": "glass-cleaner",
+      "category": "kitchen-and-glass",
+      "price": 12.99,
+      "discountPrice": null,
+      "images": [
+        "glass-cleaner.webp"
+      ],
+      "ar": {
+        "name": "ملمع ومنظف الزجاج",
+        "size": "650 مل",
+        "brand": "كادي كلين",
+        "summary": "بخاخ لتنظيف الزجاج والمرايا وتلميعها.",
+        "description": "بخاخ لتنظيف الزجاج والمرايا وتلميعها.\n- ينظف الزجاج ويلمّعه بسرعة\n- مناسب لجميع أنواع الزجاج والمرايا"
+      },
+      "en": {
+        "name": "Glass cleaner",
+        "size": "650 ml",
+        "brand": "Cady Clean",
+        "summary": "Spray that cleans and shines glass and mirrors.",
+        "description": "Spray that cleans and shines glass and mirrors.\n- Cleans and shines glass fast\n- For all kinds of glass and mirrors"
+      }
+    },
+    {
+      "slug": "carton-hand-soap-8",
+      "category": "value-cartons",
+      "price": 103,
+      "discountPrice": 89,
+      "images": [
+        "carton-hand-soap-8.webp",
+        "carton-hand-soap-8-2.webp",
+        "carton-hand-soap-8-3.webp",
+        "carton-hand-soap-8-4.webp"
+      ],
+      "ar": {
+        "name": "كرتون سائل غسيل الأيدي",
+        "size": "8 حبات × 500 مل",
+        "brand": "كادي كلين",
+        "summary": "كرتون توفير من صابون الأيدي السائل.",
+        "description": "كرتون توفير من صابون الأيدي السائل.\n- 8 عبوات، سعة كل عبوة 500 مل\n- إجمالي 4 لتر"
+      },
+      "en": {
+        "name": "Hand soap carton",
+        "size": "8 × 500 ml",
+        "brand": "Cady Clean",
+        "summary": "A value carton of liquid hand soap.",
+        "description": "A value carton of liquid hand soap.\n- 8 bottles of 500 ml\n- 4 litres in total"
+      }
+    },
+    {
+      "slug": "carton-oven-cleaner-6",
+      "category": "value-cartons",
+      "price": 113,
+      "discountPrice": 69,
+      "images": [
+        "carton-oven-cleaner-6.webp"
+      ],
+      "ar": {
+        "name": "كرتون منظف الأفران",
+        "size": "6 حبات × 1 لتر",
+        "brand": "كادي كلين",
+        "summary": "كرتون توفير من بخاخ منظف الأفران.",
+        "description": "كرتون توفير من بخاخ منظف الأفران.\n- 6 عبوات بخاخ، سعة كل عبوة لتر\n- إجمالي 6 لتر"
+      },
+      "en": {
+        "name": "Oven cleaner carton",
+        "size": "6 × 1 L",
+        "brand": "Cady Clean",
+        "summary": "A value carton of oven cleaner spray.",
+        "description": "A value carton of oven cleaner spray.\n- 6 spray bottles of 1 litre\n- 6 litres in total"
+      }
+    },
+    {
+      "slug": "carton-floor-cleaner-4",
+      "category": "value-cartons",
+      "price": 69,
+      "discountPrice": 67,
+      "images": [
+        "carton-floor-cleaner-4.webp",
+        "carton-floor-cleaner-4-2.webp",
+        "carton-floor-cleaner-4-3.webp",
+        "carton-floor-cleaner-4-4.webp"
+      ],
+      "ar": {
+        "name": "كرتون مطهر الأرضيات",
+        "size": "4 حبات × 3 لتر",
+        "brand": "كادي كلين",
+        "summary": "كرتون توفير من مطهر ومنظف الأرضيات.",
+        "description": "كرتون توفير من مطهر ومنظف الأرضيات.\n- 4 عبوات، سعة كل عبوة 3 لتر\n- إجمالي 12 لتر"
+      },
+      "en": {
+        "name": "Floor cleaner carton",
+        "size": "4 × 3 L",
+        "brand": "Cady Clean",
+        "summary": "A value carton of floor cleaner.",
+        "description": "A value carton of floor cleaner.\n- 4 bottles of 3 litres\n- 12 litres in total"
+      }
+    },
+    {
+      "slug": "carton-glass-cleaner-10",
+      "category": "value-cartons",
+      "price": 130,
+      "discountPrice": 79,
+      "images": [
+        "carton-glass-cleaner-10.webp"
+      ],
+      "ar": {
+        "name": "كرتون ملمع الزجاج",
+        "size": "10 حبات × 650 مل",
+        "brand": "كادي كلين",
+        "summary": "كرتون توفير من بخاخ ملمع ومنظف الزجاج.",
+        "description": "كرتون توفير من بخاخ ملمع ومنظف الزجاج.\n- 10 عبوات بخاخ، سعة كل عبوة 650 مل\n- إجمالي 6.5 لتر"
+      },
+      "en": {
+        "name": "Glass cleaner carton",
+        "size": "10 × 650 ml",
+        "brand": "Cady Clean",
+        "summary": "A value carton of glass cleaner spray.",
+        "description": "A value carton of glass cleaner spray.\n- 10 spray bottles of 650 ml\n- 6.5 litres in total"
+      }
+    },
+    {
+      "slug": "bundle-try-me",
+      "category": "bundles",
+      "price": 194,
+      "discountPrice": 119,
+      "images": [
+        "bundle-try-me.webp"
+      ],
+      "ar": {
+        "name": "باقة جربني",
+        "size": "11 عبوة",
+        "brand": "كادي كلين",
+        "summary": "عبوة واحدة من كل منتج تحتاجه لتنظيف البيت.",
+        "description": "عبوة واحدة من كل منتج تحتاجه لتنظيف البيت.\n- جل غسيل ملابس، شامبو عبايات، منعم ملابس\n- صابون صحون، صابون أيدي سائل، صابون أيدي رغوي\n- مطهر أرضيات، منظف أفران، منظف زجاج\n- مطهر ومعقم 750 مل، ومطهر ومعقم بخاخ"
+      },
+      "en": {
+        "name": "Try-me bundle",
+        "size": "11 items",
+        "brand": "Cady Clean",
+        "summary": "One of every product you need to clean the house.",
+        "description": "One of every product you need to clean the house.\n- Laundry gel, abaya shampoo, fabric softener\n- Dish soap, liquid hand soap, foam hand soap\n- Floor cleaner, oven cleaner, glass cleaner\n- Disinfectant 750 ml and disinfectant spray"
+      }
+    },
+    {
+      "slug": "bundle-complete",
+      "category": "bundles",
+      "price": 420,
+      "discountPrice": 269,
+      "images": [
+        "bundle-complete.webp"
+      ],
+      "ar": {
+        "name": "المجموعة الشاملة",
+        "size": "24 عبوة",
+        "brand": "كادي كلين",
+        "summary": "كل منظفات البيت في مجموعة واحدة بأكثر من 35 لتر.",
+        "description": "كل منظفات البيت في مجموعة واحدة بأكثر من 35 لتر.\n- 4 سائل غسيل صحون، 2 جل غسيل ملابس\n- 2 منعم أقمشة، 2 شامبو عبايات\n- 4 صابون أيدي سائل، 2 صابون أيدي رغوي\n- 3 مطهر أرضيات، 2 مطهر ومعقم، 1 مطهر بخاخ\n- 1 منظف أفران، 1 ملمع زجاج"
+      },
+      "en": {
+        "name": "The complete set",
+        "size": "24 items",
+        "brand": "Cady Clean",
+        "summary": "All the cleaners a home needs, over 35 litres in one set.",
+        "description": "All the cleaners a home needs, over 35 litres in one set.\n- 4 dish soaps, 2 laundry gels\n- 2 fabric softeners, 2 abaya shampoos\n- 4 liquid hand soaps, 2 foam hand soaps\n- 3 floor cleaners, 2 disinfectants, 1 disinfectant spray\n- 1 oven cleaner, 1 glass cleaner"
+      }
+    }
+  ]
+}

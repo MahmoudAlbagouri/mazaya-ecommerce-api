@@ -1,0 +1,8 @@
+{
+  "EMAIL_INVALID": "اكتب بريدًا إلكترونيًا صحيحًا",
+  "PASSWORD_REQUIRED": "كلمة المرور مطلوبة",
+  "PASSWORD_SHORT": "كلمة المرور 8 أحرف على الأقل",
+  "CURRENT_PASSWORD_INVALID": "كلمة المرور الحالية غير صحيحة",
+  "INVALID_CREDENTIALS": "البريد أو كلمة المرور غير صحيحة",
+  "SESSION_EXPIRED": "انتهت الجلسة، سجّل الدخول من جديد"
+}

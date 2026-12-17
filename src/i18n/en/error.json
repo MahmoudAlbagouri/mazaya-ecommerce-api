@@ -1,0 +1,21 @@
+{
+  "NotFoundException": "The page or item was not found.",
+  "BadRequestException": "The data sent is not valid, please check it and try again.",
+  "UnauthorizedException": "Please sign in first.",
+  "ForbiddenException": "You are not allowed to do this.",
+  "NotAcceptableException": "The request is not acceptable.",
+  "RequestTimeoutException": "The request timed out, try again later.",
+  "ConflictException": "This item already exists.",
+  "InternalServerErrorException": "Something went wrong, please try again shortly.",
+  "ServiceUnavailableException": "The service is unavailable right now, try again later.",
+  "PayloadTooLargeException": "The file or data is too large.",
+  "ThrottlerException": "Too many attempts, wait a little and try again.",
+  "UnsupportedMediaTypeException": "This file type is not supported.",
+  "ValidationException": "Please check what you entered.",
+  "DUPLICATE_VALUE": "This value is already used.",
+  "DUPLICATE_SKU": "This product code (barcode) belongs to another product.",
+  "RESOURCE_IN_USE": "This item is linked to other records and cannot be changed.",
+  "DATABASE_ERROR": "A database error occurred.",
+  "URL_INVALID": "The link is not valid, it starts with https://",
+  "PHONE_INVALID": "The phone number is not valid"
+}

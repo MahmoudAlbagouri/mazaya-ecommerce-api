@@ -1,0 +1,18 @@
+{
+  "NOT_FOUND": "We couldn't find an order with these details",
+  "CART_EMPTY": "Your cart is empty",
+  "PHONE_INVALID": "Enter a valid Saudi mobile number, like 05XXXXXXXX",
+  "NUMBER_INVALID": "The order number is not valid",
+  "PRODUCT_UNAVAILABLE": "One of the products is no longer available",
+  "OUT_OF_STOCK": "Only {available} of \"{name}\" left right now",
+  "SOLD_OUT": "\"{name}\" is sold out",
+  "BELOW_MINIMUM": "The minimum order is SAR {min}",
+  "CLOSED": "We are not taking orders right now, please try later",
+  "LIMIT_LINES": "One order can have up to {max} different products",
+  "LIMIT_PERLINE": "Up to {max} of one product; contact the branch for more",
+  "LIMIT_TOTAL": "One order can have up to {max} pieces; contact the branch for more",
+  "TOO_MANY_OPEN": "You have {max} uncollected orders with this number. Collect them first or contact the branch",
+  "CANNOT_CANCEL": "The branch is already preparing your order; contact us to cancel it",
+  "CANNOT_REOPEN": "A cancelled order cannot be reopened",
+  "LINK_EXPIRED": "This tracking link has expired"
+}

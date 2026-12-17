@@ -1,0 +1,21 @@
+{
+  "NotFoundException": "الصفحة أو العنصر غير موجود.",
+  "BadRequestException": "البيانات المرسلة غير صحيحة، راجعها وجرّب مرة ثانية.",
+  "UnauthorizedException": "سجّل الدخول أولًا.",
+  "ForbiddenException": "ليس لديك صلاحية لتنفيذ هذا الإجراء.",
+  "NotAcceptableException": "الطلب غير مقبول.",
+  "RequestTimeoutException": "انتهت مهلة الطلب، جرّب لاحقًا.",
+  "ConflictException": "هذا العنصر موجود بالفعل.",
+  "InternalServerErrorException": "حدث خطأ غير متوقع، جرّب بعد قليل.",
+  "ServiceUnavailableException": "الخدمة غير متاحة حاليًا، جرّب لاحقًا.",
+  "PayloadTooLargeException": "حجم الملف أو البيانات كبير جدًا.",
+  "ThrottlerException": "محاولات كثيرة، انتظر قليلًا ثم جرّب مرة ثانية.",
+  "UnsupportedMediaTypeException": "نوع الملف غير مدعوم.",
+  "ValidationException": "راجع البيانات المدخلة.",
+  "DUPLICATE_VALUE": "هذه القيمة مستخدمة بالفعل.",
+  "DUPLICATE_SKU": "رمز المنتج (الباركود) مستخدم لمنتج آخر.",
+  "RESOURCE_IN_USE": "لا يمكن تنفيذ العملية لأن هذا العنصر مرتبط ببيانات أخرى.",
+  "DATABASE_ERROR": "حدث خطأ في قاعدة البيانات.",
+  "URL_INVALID": "الرابط غير صحيح، يبدأ بـ https://",
+  "PHONE_INVALID": "رقم الهاتف غير صحيح"
+}

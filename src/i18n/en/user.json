@@ -1,0 +1,8 @@
+{
+  "EMAIL_INVALID": "Enter a valid email address",
+  "PASSWORD_REQUIRED": "The password is required",
+  "PASSWORD_SHORT": "The password needs at least 8 characters",
+  "CURRENT_PASSWORD_INVALID": "The current password is wrong",
+  "INVALID_CREDENTIALS": "Wrong email or password",
+  "SESSION_EXPIRED": "Your session has ended, please sign in again"
+}
